@@ -16,12 +16,19 @@
 # 𝘛𝘦𝘢𝘮
 
 > @Inhaber - Serverinhaber 
+
 > @Teamleitung  - Organisiert das Team
+
 > @Admin  - Organisiert Events & Partnerschaften 
+
 > @Sr. Developer , @Developer , @Jr. Developer - arbeiten aktiv an neuen und alten Systemen
+
 > @Architekt , @Sr. Builder , @Builder , @Jr. Builder - erschaffen, Maps, Häuser um das Spielerlebnis zu verbessern
+
 > @Sr Moderator , @Moderator , @Sr Moderator  - helfen euch bei allem was auf dem Minecraft-Server passiert
+
 > @Sr. Supporter , @Supporter , @Jr. Supporter  -  helfen euch bei allem was auf dem Discord-Server passiert
+
 > 
 > - Das Unnötige Erwähnen des Teams ist untersagt.
 > - Das Team besteht nicht aus KIs wir sind Menschen und bitten auch um Verständnis und Geduld.
